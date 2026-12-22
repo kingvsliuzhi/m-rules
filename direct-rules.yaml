@@ -39,8 +39,6 @@ payload:
   - DOMAIN-SUFFIX,douyin.com
   - DOMAIN-SUFFIX,snssdk.com
   - DOMAIN-SUFFIX,amemv.com
-  - DOMAIN-SUFFIX,bytedns1.com
   - DOMAIN-SUFFIX,douyinvod.com
-  - DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-SUFFIX,iesdouyin.com
-  - DOMAIN-SUFFIX,bytedance.com
+  - DOMAIN-SUFFIX,bytedns1.com
