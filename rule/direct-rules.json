@@ -10,15 +10,23 @@
     },
     {
       "domain_suffix": [
+        "amemv.com",
+        "bytedance.com",
+        "bytedns1.com",
+        "byteimg.com",
         "cdn.jsdelivr.net",
+        "douyin.com",
+        "douyinvod.com",
         "fuckcloudnative.io",
         "icloudnative.io",
+        "iesdouyin.com",
         "kjeek.com",
         "nexon.co.jp",
         "nexon.com",
         "nexon.io",
         "nexoncdn.co.kr",
         "sealos.io",
+        "snssdk.com",
         "ssrdog.com"
       ]
     },
